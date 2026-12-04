@@ -1,0 +1,35 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">Mosbell Frog</string>
+    <string id="MenuTitle">Mosbell Frog</string>
+    <string id="SetLayout">Tata Letak</string>
+    <string id="LayoutClassic">Klasik</string>
+    <string id="LayoutCharFocus">Fokus Mochi</string>
+    <string id="LayoutMinimal">Minimal</string>
+    <string id="SetSceneMode">Mode Latar</string>
+    <string id="ModeAuto">Otomatis</string>
+    <string id="ModeManual">Manual</string>
+    <string id="SetManualScene">Pilih Latar</string>
+    <string id="SceneMisty">Pagi Berkabut</string>
+    <string id="SceneSunny">Kolam Cerah</string>
+    <string id="SceneAfternoon">Taman Sore</string>
+    <string id="SceneSunset">Dermaga Senja</string>
+    <string id="SceneMoonlit">Kolam Malam</string>
+    <string id="SetTimeChar">Pose Ikut Jam</string>
+    <string id="SetNightZ">Animasi Zzz Malam</string>
+    <string id="SetAmbientFx">Efek Kunang-Kunang</string>
+    <string id="SetMetric1">Metrik 1</string>
+    <string id="SetMetric2">Metrik 2</string>
+    <string id="MetricNone">Kosong</string>
+    <string id="MetricSteps">Langkah</string>
+    <string id="MetricHr">Detak Jantung</string>
+    <string id="MetricCalories">Kalori</string>
+    <string id="MetricBattery">Baterai</string>
+    <string id="SetShowDate">Tampilkan Tanggal</string>
+    <string id="SetDateLang">Bahasa Tanggal</string>
+    <string id="DateLangAuto">Otomatis (Jam)</string>
+    <string id="DateLangEn">Inggris</string>
+    <string id="DateLangId">Indonesia</string>
+    <string id="DefaultDateLang">id</string>
+    <string id="OptOn">Aktif</string>
+    <string id="OptOff">Mati</string>
+</strings>

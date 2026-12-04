@@ -1,0 +1,5 @@
+<fonts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <font id="MosbellTimeFont" filename="mosbell_time_390.fnt" antialias="false" filter="0123456789:"/>
+    <font id="MosbellTimeAodFont" filename="mosbell_time_aod_390.fnt" antialias="false" filter="0123456789:"/>
+    <font id="MosbellLabelFont" filename="mosbell_label_390.fnt" antialias="false" filter="0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ:/%-.,! "/>
+</fonts>

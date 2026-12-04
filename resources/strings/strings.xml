@@ -1,0 +1,35 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">Mosbell Frog</string>
+    <string id="MenuTitle">Mosbell Frog</string>
+    <string id="SetLayout">Layout</string>
+    <string id="LayoutClassic">Classic</string>
+    <string id="LayoutCharFocus">Char Focus</string>
+    <string id="LayoutMinimal">Minimal</string>
+    <string id="SetSceneMode">Scene Mode</string>
+    <string id="ModeAuto">Automatic</string>
+    <string id="ModeManual">Manual</string>
+    <string id="SetManualScene">Manual Scene</string>
+    <string id="SceneMisty">Misty Morning</string>
+    <string id="SceneSunny">Sunny Pond</string>
+    <string id="SceneAfternoon">Afternoon Garden</string>
+    <string id="SceneSunset">Sunset Dock</string>
+    <string id="SceneMoonlit">Moonlit Pond</string>
+    <string id="SetTimeChar">Time-Based Mochi</string>
+    <string id="SetNightZ">Night Sleep Zzz</string>
+    <string id="SetAmbientFx">Ambient FX</string>
+    <string id="SetMetric1">Metric 1</string>
+    <string id="SetMetric2">Metric 2</string>
+    <string id="MetricNone">None</string>
+    <string id="MetricSteps">Steps</string>
+    <string id="MetricHr">Heart Rate</string>
+    <string id="MetricCalories">Calories</string>
+    <string id="MetricBattery">Battery</string>
+    <string id="SetShowDate">Show Date</string>
+    <string id="SetDateLang">Date Language</string>
+    <string id="DateLangAuto">Auto (Watch)</string>
+    <string id="DateLangEn">English</string>
+    <string id="DateLangId">Indonesia</string>
+    <string id="DefaultDateLang">en</string>
+    <string id="OptOn">On</string>
+    <string id="OptOff">Off</string>
+</strings>

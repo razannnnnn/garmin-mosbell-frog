@@ -1,0 +1,12 @@
+<properties xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <property id="layoutMode" type="number">0</property>
+    <property id="sceneMode" type="number">0</property>
+    <property id="manualScene" type="number">1</property>
+    <property id="timeBasedChar" type="boolean">true</property>
+    <property id="nightSleepZ" type="boolean">true</property>
+    <property id="ambientFx" type="boolean">true</property>
+    <property id="metric1" type="number">1</property>
+    <property id="metric2" type="number">2</property>
+    <property id="showDate" type="boolean">true</property>
+    <property id="dateLang" type="number">0</property>
+</properties>

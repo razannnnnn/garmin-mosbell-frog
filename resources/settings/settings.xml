@@ -1,0 +1,70 @@
+<settings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <setting propertyKey="@Properties.layoutMode" title="@Strings.SetLayout">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.LayoutClassic</listEntry>
+            <listEntry value="1">@Strings.LayoutCharFocus</listEntry>
+            <listEntry value="2">@Strings.LayoutMinimal</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.sceneMode" title="@Strings.SetSceneMode">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ModeAuto</listEntry>
+            <listEntry value="1">@Strings.ModeManual</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.manualScene" title="@Strings.SetManualScene">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.SceneMisty</listEntry>
+            <listEntry value="1">@Strings.SceneSunny</listEntry>
+            <listEntry value="2">@Strings.SceneAfternoon</listEntry>
+            <listEntry value="3">@Strings.SceneSunset</listEntry>
+            <listEntry value="4">@Strings.SceneMoonlit</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.timeBasedChar" title="@Strings.SetTimeChar">
+        <settingConfig type="boolean"/>
+    </setting>
+
+    <setting propertyKey="@Properties.nightSleepZ" title="@Strings.SetNightZ">
+        <settingConfig type="boolean"/>
+    </setting>
+
+    <setting propertyKey="@Properties.ambientFx" title="@Strings.SetAmbientFx">
+        <settingConfig type="boolean"/>
+    </setting>
+
+    <setting propertyKey="@Properties.metric1" title="@Strings.SetMetric1">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.MetricNone</listEntry>
+            <listEntry value="1">@Strings.MetricSteps</listEntry>
+            <listEntry value="2">@Strings.MetricHr</listEntry>
+            <listEntry value="3">@Strings.MetricCalories</listEntry>
+            <listEntry value="4">@Strings.MetricBattery</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.metric2" title="@Strings.SetMetric2">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.MetricNone</listEntry>
+            <listEntry value="1">@Strings.MetricSteps</listEntry>
+            <listEntry value="2">@Strings.MetricHr</listEntry>
+            <listEntry value="3">@Strings.MetricCalories</listEntry>
+            <listEntry value="4">@Strings.MetricBattery</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.showDate" title="@Strings.SetShowDate">
+        <settingConfig type="boolean"/>
+    </setting>
+
+    <setting propertyKey="@Properties.dateLang" title="@Strings.SetDateLang">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.DateLangAuto</listEntry>
+            <listEntry value="1">@Strings.DateLangEn</listEntry>
+            <listEntry value="2">@Strings.DateLangId</listEntry>
+        </settingConfig>
+    </setting>
+</settings>

@@ -1,0 +1,393 @@
+<drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>527F83</color>
+            <color>91B86B</color>
+            <color>BDD684</color>
+            <color>FFFDF5</color>
+            <color>19221D</color>
+            <color>668B55</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>496C46</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgMistyMorning" filename="bg_misty_morning.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="true">
+            <color>587878</color>
+            <color>7D9E99</color>
+            <color>A7C2BA</color>
+            <color>466462</color>
+            <color>354F4B</color>
+            <color>26352D</color>
+            <color>668B55</color>
+            <color>CEDFD6</color>
+            <color>583E2E</color>
+            <color>496C46</color>
+            <color>866146</color>
+            <color>8FB56D</color>
+            <color>4E7D80</color>
+            <color>7AA6A3</color>
+            <color>355B65</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgSunnyPond" filename="bg_sunny_pond.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="true">
+            <color>4A8CA8</color>
+            <color>72B0C7</color>
+            <color>F4F0E0</color>
+            <color>A6D1DC</color>
+            <color>3D5E3E</color>
+            <color>26352D</color>
+            <color>668B55</color>
+            <color>5E3F2C</color>
+            <color>91B86B</color>
+            <color>8D6244</color>
+            <color>527F83</color>
+            <color>E5988B</color>
+            <color>82B8B5</color>
+            <color>355B65</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgAfternoonGarden" filename="bg_afternoon_garden.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="true">
+            <color>A67F5B</color>
+            <color>CFA778</color>
+            <color>E8C999</color>
+            <color>F4E4BE</color>
+            <color>26352D</color>
+            <color>668B55</color>
+            <color>664530</color>
+            <color>42613D</color>
+            <color>91B86B</color>
+            <color>946948</color>
+            <color>D98B55</color>
+            <color>BDD684</color>
+            <color>C45335</color>
+            <color>3B6368</color>
+            <color>527F83</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgSunsetDock" filename="bg_sunset_dock.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="true">
+            <color>3B3854</color>
+            <color>6D4A63</color>
+            <color>B2625C</color>
+            <color>283036</color>
+            <color>DF8B5E</color>
+            <color>F0B975</color>
+            <color>F6DEA3</color>
+            <color>4A4F66</color>
+            <color>E6B06E</color>
+            <color>B86E56</color>
+            <color>211E29</color>
+            <color>9E6D4E</color>
+            <color>734C38</color>
+            <color>4A3125</color>
+            <color>2C3B4D</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgMoonlitPond" filename="bg_moonlit_pond.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="true">
+            <color>141D2B</color>
+            <color>B8C7D4</color>
+            <color>1E2C42</color>
+            <color>F0E3BD</color>
+            <color>192826</color>
+            <color>2A3D58</color>
+            <color>3A5B4B</color>
+            <color>291E1B</color>
+            <color>253D36</color>
+            <color>44322B</color>
+            <color>E9D987</color>
+            <color>D98B55</color>
+            <color>264354</color>
+            <color>466D78</color>
+            <color>182B3A</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiIdle0" filename="mochi_idle_0.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>91B86B</color>
+            <color>BDD684</color>
+            <color>FFFDF5</color>
+            <color>19221D</color>
+            <color>668B55</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>496C46</color>
+            <color>D5C392</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiIdle1" filename="mochi_idle_1.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>91B86B</color>
+            <color>BDD684</color>
+            <color>19221D</color>
+            <color>668B55</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>496C46</color>
+            <color>D5C392</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiWake0" filename="mochi_wake_0.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>91B86B</color>
+            <color>BDD684</color>
+            <color>19221D</color>
+            <color>668B55</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>496C46</color>
+            <color>D5C392</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiWake1" filename="mochi_wake_1.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>668B55</color>
+            <color>91B86B</color>
+            <color>BDD684</color>
+            <color>19221D</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>496C46</color>
+            <color>D5C392</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiHop0" filename="mochi_hop_0.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>91B86B</color>
+            <color>BDD684</color>
+            <color>FFFDF5</color>
+            <color>19221D</color>
+            <color>668B55</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>496C46</color>
+            <color>D5C392</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiHop1" filename="mochi_hop_1.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>91B86B</color>
+            <color>BDD684</color>
+            <color>FFFDF5</color>
+            <color>19221D</color>
+            <color>668B55</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>D5C392</color>
+            <color>496C46</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiSleep0" filename="mochi_sleep_0.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>91B86B</color>
+            <color>BDD684</color>
+            <color>668B55</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>496C46</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>D5C392</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiSleep1" filename="mochi_sleep_1.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>91B86B</color>
+            <color>BDD684</color>
+            <color>668B55</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>496C46</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>D5C392</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiHappy0" filename="mochi_happy_0.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>668B55</color>
+            <color>91B86B</color>
+            <color>BDD684</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>496C46</color>
+            <color>D5C392</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiHappy1" filename="mochi_happy_1.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>91B86B</color>
+            <color>FFFDF5</color>
+            <color>19221D</color>
+            <color>BDD684</color>
+            <color>668B55</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>496C46</color>
+            <color>D5C392</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiFish0" filename="mochi_fish_0.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>8A6243</color>
+            <color>26352D</color>
+            <color>82B8B5</color>
+            <color>91B86B</color>
+            <color>BDD684</color>
+            <color>FFFDF5</color>
+            <color>19221D</color>
+            <color>668B55</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>496C46</color>
+            <color>D5C392</color>
+            <color>C45335</color>
+        </palette>
+    </bitmap>
+    <bitmap id="MochiFish1" filename="mochi_fish_1.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>91B86B</color>
+            <color>8A6243</color>
+            <color>BDD684</color>
+            <color>FFFDF5</color>
+            <color>19221D</color>
+            <color>82B8B5</color>
+            <color>668B55</color>
+            <color>E5988B</color>
+            <color>D98B55</color>
+            <color>AE5936</color>
+            <color>F0E3BD</color>
+            <color>496C46</color>
+            <color>D5C392</color>
+            <color>C45335</color>
+        </palette>
+    </bitmap>
+    <bitmap id="FxSleepZSm" filename="fx_sleep_z_sm.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>F5EED6</color>
+            <color>E9D987</color>
+        </palette>
+    </bitmap>
+    <bitmap id="FxSleepZLg" filename="fx_sleep_z_lg.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>26352D</color>
+            <color>F5EED6</color>
+            <color>E9D987</color>
+        </palette>
+    </bitmap>
+    <bitmap id="FxFirefly" filename="fx_firefly.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>D98B55</color>
+            <color>E9D987</color>
+            <color>F5EED6</color>
+        </palette>
+    </bitmap>
+    <bitmap id="FxRipple" filename="fx_ripple.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>527F83</color>
+            <color>82B8B5</color>
+        </palette>
+    </bitmap>
+    <bitmap id="IconShoeSteps" filename="icon_shoe_steps.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>C45335</color>
+            <color>233638</color>
+            <color>D98B55</color>
+            <color>F0E3BD</color>
+            <color>A8DBD4</color>
+            <color>527F83</color>
+            <color>E9D987</color>
+            <color>355B65</color>
+            <color>7FB7B3</color>
+            <color>8C9A96</color>
+        </palette>
+    </bitmap>
+    <bitmap id="IconShoeBlaze" filename="icon_shoe_blaze.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>C45335</color>
+            <color>D98B55</color>
+            <color>233638</color>
+            <color>F0E3BD</color>
+            <color>A8DBD4</color>
+            <color>E9D987</color>
+            <color>527F83</color>
+            <color>FFFDF5</color>
+            <color>355B65</color>
+            <color>7FB7B3</color>
+            <color>8C9A96</color>
+        </palette>
+    </bitmap>
+    <bitmap id="IconHeart" filename="icon_heart.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>233638</color>
+            <color>D4625A</color>
+            <color>FFFDF5</color>
+            <color>9E3F3B</color>
+        </palette>
+    </bitmap>
+    <bitmap id="IconFireCal" filename="icon_fire_cal.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>C45335</color>
+            <color>D98B55</color>
+            <color>E9D987</color>
+            <color>FFFDF5</color>
+        </palette>
+    </bitmap>
+    <bitmap id="IconBatteryLow" filename="icon_battery_low.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>233638</color>
+            <color>D4625A</color>
+            <color>355B65</color>
+        </palette>
+    </bitmap>
+    <bitmap id="IconBatteryMid" filename="icon_battery_mid.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>233638</color>
+            <color>E9D987</color>
+            <color>355B65</color>
+        </palette>
+    </bitmap>
+    <bitmap id="IconBatteryHigh" filename="icon_battery_high.png" dithering="none" packingFormat="default">
+        <palette disableTransparency="false">
+            <color>233638</color>
+            <color>7EB068</color>
+        </palette>
+    </bitmap>
+</drawables>

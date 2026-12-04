@@ -1,0 +1,8 @@
+bin/
+__pycache__/
+*.pyc
+.venv/
+*.prg
+*.iq
+*.prg.debug.xml
+*.prg.debug.json
